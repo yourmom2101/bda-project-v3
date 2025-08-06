@@ -128,4 +128,4 @@ For questions or suggestions, please open an issue on GitHub.
 
 ---
 
-**Note**: This project is for educational and research purposes. Model predictions should not be used as the sole basis for real estate decisions. 
+**Note**: This project is for educational and research purposes. Model predictions should not be used as the sole basis for real estate decisions. # bda-project-v3
