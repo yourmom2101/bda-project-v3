@@ -1,0 +1,25 @@
+SIMPLE MODEL SUMMARY
+===================
+
+Features Used:
+- Fin_sqft
+- Total_Bathrooms
+- Lotsize
+- District
+- Property_Age
+- Sale_Year
+
+Model Performance:
+Random Forest R²: 0.7872
+Random Forest RMSE: $41,732
+Linear Regression R²: 0.3577
+Linear Regression RMSE: $72,505
+
+Best Model: Random Forest with R² = 0.7872
+
+Top 5 Most Important Features (Random Forest):
+Fin_sqft: 0.3880
+District: 0.2333
+Lotsize: 0.1221
+Property_Age: 0.1108
+Total_Bathrooms: 0.1018

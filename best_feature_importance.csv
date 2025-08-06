@@ -1,0 +1,11 @@
+feature,importance
+District_Mean_Price,0.41103074
+Fin_sqft,0.20670134
+Total_Bathrooms,0.1763188
+Lotsize,0.061270285
+District,0.06119358
+Property_Age,0.03378788
+Sale_Year,0.027615173
+Lot_to_house_ratio,0.022082154
+Fin_sqft_Squared,0.0
+Years_since_2010,0.0
