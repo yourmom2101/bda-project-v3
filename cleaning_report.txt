@@ -1,0 +1,17 @@
+DATA CLEANING REPORT
+==================
+
+Original dataset: 24,634 residential properties
+Final dataset: 24526 properties
+Properties removed: 108
+
+Cleaning steps applied:
+1. Removed $0 sale prices
+2. Removed prices >$10M
+3. Removed invalid year built values
+4. Removed 0 square footage properties
+5. Filled missing Style and Extwall with 'Unknown'
+6. Removed CondoProject column
+7. Removed duplicate address/sale_date combinations
+8. Fixed invalid bedroom counts
+9. Created new features: Property_Age, Price_per_sqft, Total_Bathrooms, Sale_Year

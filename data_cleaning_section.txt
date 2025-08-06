@@ -1,0 +1,13 @@
+DATA CLEANING AND PREPROCESSING
+
+The initial dataset contained 34,523 property sales records spanning from 2002 to 2018, including residential, commercial, condominium, and apartment properties. To focus our analysis on residential house price prediction, we filtered the dataset to include only residential properties, reducing the dataset to 24,634 records.
+
+Several data quality issues were identified and addressed during the cleaning process. First, we removed properties with sale prices of $0, which likely represent data entry errors or non-market transactions. Additionally, we eliminated properties with unrealistically low sale prices below $10,000, as these values are inconsistent with typical residential real estate transactions and may indicate data quality issues or non-market sales such as family transfers or foreclosures.
+
+To ensure data integrity, we removed properties with invalid construction years (values of 0 or future years beyond the current date) and properties with zero square footage, as these represent impossible or erroneous values. We also identified and removed 66 duplicate records based on matching address and sale date combinations.
+
+Missing values were handled by filling missing property style and exterior wall material information with "Unknown" categories, while the condominium project column was removed entirely as it was not relevant for residential properties. We also corrected logical inconsistencies where the number of bedrooms exceeded the total number of rooms.
+
+Feature engineering was performed to create additional predictive variables. Property age was calculated as the difference between the current year and the year built. Price per square foot was computed by dividing sale price by finished square footage. Total bathroom count was derived by summing full and half bathrooms. Sale year was extracted from the sale date for temporal analysis.
+
+After cleaning, the final dataset contained 24,483 residential properties with sale prices ranging from $10,000 to $1,800,000, construction years from 1835 to 2018, and finished square footage from 256 to 9,698 square feet. The cleaning process removed 151 records (0.6% of the original residential dataset), ensuring high data quality while preserving the majority of valid observations for analysis.
