@@ -1,0 +1,40 @@
+CROSS-VALIDATION ANALYSIS REPORT
+================================
+
+Dataset Information:
+Total samples: 24,483
+Features: 6
+Cross-validation: 5-fold
+
+Cross-Validation Results:
+--------------------------------------------------
+
+Linear Regression:
+  R² Score: 0.3510 ± 0.0139
+  RMSE: $69,656 ± $3,477
+  MAE: $45,110 ± $959
+
+Random Forest:
+  R² Score: 0.7622 ± 0.0145
+  RMSE: $42,115 ± $1,861
+  MAE: $26,349 ± $287
+
+Final Test Set Results:
+------------------------------
+
+Linear Regression:
+  R² Score: 0.3577
+  RMSE: $72,505
+  MAE: $46,300
+
+Random Forest:
+  R² Score: 0.7860
+  RMSE: $41,849
+  MAE: $26,526
+
+Key Insights:
+---------------
+1. Cross-validation provides more robust model evaluation
+2. Random Forest consistently outperforms Linear Regression
+3. Model performance is stable across different folds
+4. Final test set results align with cross-validation results

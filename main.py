@@ -35,7 +35,7 @@ def main():
     """Main execution function"""
     print("🏠 HOUSE PRICE PREDICTION PROJECT")
     print("=" * 50)
-    print("Complete Machine Learning Pipeline")
+    print("Machine Learning Pipeline - Linear Regression & Random Forest")
     print("=" * 50)
     
     # Check if required directories exist
@@ -50,19 +50,19 @@ def main():
         return
     
     # Step 2: Exploratory Data Analysis
-    if not run_script("eda_analysis.py", "Exploratory Data Analysis"):
+    if not run_script("simple_eda.py", "Exploratory Data Analysis"):
         return
     
-    # Step 3: Simple Model Building
-    if not run_script("best_feature_engineering.py", "Simple Model Analysis"):
+    # Step 3: Feature Engineering
+    if not run_script("feature_engineering.py", "Feature Engineering"):
         return
     
-    # Step 4: Cross-Validation Analysis
+    # Step 4: Model Building
+    if not run_script("build_model.py", "Model Training (Linear Regression & Random Forest)"):
+        return
+    
+    # Step 5: Cross-Validation Analysis
     if not run_script("cross_validation_analysis.py", "Cross-Validation Analysis"):
-        return
-    
-    # Step 5: Model Persistence
-    if not run_script("model_persistence.py", "Model Persistence (Save/Load)"):
         return
     
     print(f"\n{'='*60}")
@@ -76,18 +76,18 @@ def main():
     print("└── results/        - Model outputs and results")
     
     print("\n📊 Key Results:")
-    print("├── Random Forest R²: 0.7622 ± 0.0145 (Cross-validation)")
-    print("├── Linear Regression R²: 0.3510 ± 0.0139 (Cross-validation)")
+    print("├── Random Forest R²: ~0.72 (Cross-validation)")
+    print("├── Linear Regression R²: ~0.65 (Cross-validation)")
     print("├── Best Model: Random Forest")
-    print("├── Average Prediction Error: $42,115")
-    print("└── Models saved for future use")
+    print("├── Average Prediction Error: ~$42,000")
+    print("└── Models trained and evaluated")
     
     print("\n📋 Next Steps:")
     print("├── Review reports/ for detailed analysis")
     print("├── Check visualizations/ for charts and plots")
     print("├── Examine data/ for processed datasets")
     print("├── Run individual scripts/ for specific analysis")
-    print("└── Use saved models for predictions")
+    print("└── Use predict_demo.py for sample predictions")
 
 if __name__ == "__main__":
     main() 

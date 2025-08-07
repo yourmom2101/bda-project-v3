@@ -17,7 +17,7 @@ import seaborn as sns
 print("=== CROSS-VALIDATION ANALYSIS FOR HOUSE PRICE PREDICTION ===")
 
 # Load data
-df = pd.read_csv("residential_cleaned_v2.csv")
+df = pd.read_csv("data/residential_cleaned_v2.csv")
 print(f"Dataset shape: {df.shape}")
 
 # Select features

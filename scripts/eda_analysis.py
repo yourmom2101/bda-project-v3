@@ -17,7 +17,7 @@ print("=== EXPLORATORY DATA ANALYSIS ===")
 
 # Load the cleaned data
 print("Loading cleaned data...")
-df = pd.read_csv("residential_cleaned_v2.csv")
+df = pd.read_csv("data/residential_cleaned_v2.csv")
 print(f"Dataset shape: {df.shape}")
 
 # 1. BASIC STATISTICS

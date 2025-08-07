@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt
 print("=== ADVANCED FEATURE ENGINEERING ===")
 
 # Load data
-df = pd.read_csv("residential_cleaned_v2.csv")
+df = pd.read_csv("data/residential_cleaned_v2.csv")
 print(f"Original dataset shape: {df.shape}")
 
 # 1. BASIC FEATURE ENGINEERING

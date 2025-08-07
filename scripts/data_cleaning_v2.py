@@ -11,7 +11,7 @@ print("=== DATA CLEANING PROCESS V2 ===")
 
 # Load the residential data
 print("Loading residential data...")
-df = pd.read_csv("residential_properties.csv")
+df = pd.read_csv("data/residential_properties.csv")
 print(f"Original shape: {df.shape}")
 
 # 1. REMOVE OBVIOUS OUTLIERS
@@ -92,8 +92,8 @@ print(f"Year built range: {df['Year_Built'].min()} - {df['Year_Built'].max()}")
 print(f"Square footage range: {df['Fin_sqft'].min():,} - {df['Fin_sqft'].max():,} sqft")
 
 # Save cleaned dataset
-df.to_csv("residential_cleaned_v2.csv", index=False)
-print("\nCleaned dataset saved as: residential_cleaned_v2.csv")
+df.to_csv("data/residential_cleaned_v2.csv", index=False)
+print("\nCleaned dataset saved as: data/residential_cleaned_v2.csv")
 
 # Create cleaning report
 with open("cleaning_report_v2.txt", "w") as f:

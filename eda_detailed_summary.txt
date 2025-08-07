@@ -1,0 +1,33 @@
+EXPLORATORY DATA ANALYSIS - DETAILED SUMMARY
+=============================================
+
+Dataset Overview:
+Total properties: 24,483
+Price range: $10,000 - $1,800,000
+Average price: $139,408
+Median price: $128,600
+Standard deviation: $86,614
+
+Key Correlations with Price:
+Price_per_sqft: 0.609
+Fin_sqft: 0.544
+Total_Bathrooms: 0.487
+Lotsize: 0.215
+Property_Age: 0.021
+Year_Built: -0.021
+Bdrms: nan
+Nr_of_rms: nan
+
+Property Characteristics:
+Average square footage: 1,504 sqft
+Average property age: 84.1 years
+Average bedrooms: 0.0
+Average bathrooms: 1.8
+
+Geographic Distribution:
+Number of districts: 15
+Number of neighborhoods: 141
+
+Temporal Distribution:
+Sale years: 2002 - 2018
+Most active year: 2018 (4,097 sales)
