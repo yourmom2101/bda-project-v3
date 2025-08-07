@@ -1,0 +1,36 @@
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Web Application
+Flask>=2.2.0
+Werkzeug>=2.2.0
+
+# Advanced Machine Learning
+xgboost>=1.6.0
+lightgbm>=3.3.0
+catboost>=1.1.0
+
+# Statistical Analysis
+scipy>=1.9.0
+statsmodels>=0.13.0
+
+# Data Processing
+openpyxl>=3.0.0
+xlrd>=2.0.0
+
+# Visualization
+plotly>=5.10.0
+bokeh>=2.4.0
+
+# Utilities
+tqdm>=4.64.0
+joblib>=1.2.0
+pathlib2>=2.3.0
+
+# Development
+jupyter>=1.0.0
+ipykernel>=6.0.0 

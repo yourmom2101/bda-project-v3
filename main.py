@@ -61,6 +61,10 @@ def main():
     if not run_script("cross_validation_analysis.py", "Cross-Validation Analysis"):
         return
     
+    # Step 5: Model Persistence
+    if not run_script("model_persistence.py", "Model Persistence (Save/Load)"):
+        return
+    
     print(f"\n{'='*60}")
     print("🎉 PROJECT COMPLETED SUCCESSFULLY!")
     print(f"{'='*60}")
@@ -75,13 +79,15 @@ def main():
     print("├── Random Forest R²: 0.7622 ± 0.0145 (Cross-validation)")
     print("├── Linear Regression R²: 0.3510 ± 0.0139 (Cross-validation)")
     print("├── Best Model: Random Forest")
-    print("└── Average Prediction Error: $42,115")
+    print("├── Average Prediction Error: $42,115")
+    print("└── Models saved for future use")
     
     print("\n📋 Next Steps:")
     print("├── Review reports/ for detailed analysis")
     print("├── Check visualizations/ for charts and plots")
     print("├── Examine data/ for processed datasets")
-    print("└── Run individual scripts/ for specific analysis")
+    print("├── Run individual scripts/ for specific analysis")
+    print("└── Use saved models for predictions")
 
 if __name__ == "__main__":
     main() 
