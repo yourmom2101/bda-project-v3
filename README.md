@@ -1,12 +1,12 @@
-# 🏠 House Price Predictor
+# House Price Predictor
 
 A machine learning project that predicts residential property sale prices using Linear Regression and Random Forest models.
 
-## 📊 Project Overview
+## Project Overview
 
 This project analyzes residential property data from Milwaukee (2002-2022) to predict sale prices using supervised learning techniques. The dataset contains detailed property characteristics including square footage, bedrooms, bathrooms, year built, and architectural features.
 
-## 🎯 Key Features
+##  Key Features
 
 - **Data Cleaning & Preprocessing**: Comprehensive data cleaning pipeline
 - **Feature Engineering**: Creation of derived features like property age and price per square foot
@@ -15,7 +15,7 @@ This project analyzes residential property data from Milwaukee (2002-2022) to pr
 - **Visualization**: Data exploration and model performance visualizations
 - **Performance Metrics**: R² Score, RMSE, and MAE evaluation
 
-## 📈 Model Performance
+## Model Performance
 
 ### Linear Regression
 - **R² Score**: 0.65
@@ -27,7 +27,7 @@ This project analyzes residential property data from Milwaukee (2002-2022) to pr
 - **RMSE**: $41,892
 - **MAE**: $29,847
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 sales_price_predictor/
@@ -75,7 +75,7 @@ sales_price_predictor/
    - Check `reports/` for detailed analysis
    - Check `visualizations/` for generated plots
 
-## 📊 Dataset
+## Dataset
 
 The dataset contains 23,870 residential properties with the following key features:
 - **Sale Price**: Target variable (filtered to < $300,000)
@@ -86,7 +86,7 @@ The dataset contains 23,870 residential properties with the following key featur
 - **Architectural Style**: Property design type
 - **District**: Geographic location
 
-## 🔧 Technical Details
+## Technical Details
 
 ### Data Processing Pipeline
 1. **Data Cleaning**: Remove outliers, handle missing values
@@ -101,7 +101,7 @@ The dataset contains 23,870 residential properties with the following key featur
 - **Cross-Validation**: 5-fold CV for robust evaluation
 - **Feature Importance**: Analysis of predictive variables
 
-## 📈 Key Insights
+## Key Insights
 
 ### Feature Importance (Random Forest)
 1. **Square Footage** (0.42) - Most important predictor
@@ -116,7 +116,7 @@ The dataset contains 23,870 residential properties with the following key featur
 - **Median Price**: $110,000
 - **Most Common**: 3-bedroom, 1-bathroom properties
 
-## 📝 Usage Examples
+##  Usage Examples
 
 ### Basic Prediction
 ```python
@@ -140,13 +140,13 @@ python scripts/simple_eda.py
 python scripts/build_model.py
 ```
 
-## 📊 Generated Reports
+## Generated Reports
 
 - **Data Cleaning Report**: Details of preprocessing steps
 - **Cross-Validation Report**: Model performance across folds
 - **Model Summary**: Final model performance and insights
 
-## 🎓 Learning Objectives
+## Learning Objectives
 
 This project demonstrates:
 - Data cleaning and preprocessing techniques
@@ -155,7 +155,7 @@ This project demonstrates:
 - Cross-validation for robust assessment
 - Visualization of results and insights
 
-## 📚 Dependencies
+##  Dependencies
 
 - **pandas**: Data manipulation and analysis
 - **numpy**: Numerical computing
@@ -164,10 +164,10 @@ This project demonstrates:
 - **seaborn**: Statistical data visualization
 - **jupyter**: Interactive development environment
 
-## 🤝 Contributing
+##  Contributing
 
 Feel free to submit issues and enhancement requests!
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License.
