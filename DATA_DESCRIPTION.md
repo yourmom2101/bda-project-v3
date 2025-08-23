@@ -1,12 +1,12 @@
-# 📊 Comprehensive Data Description: Residential Properties Dataset
+#  Comprehensive Data Description: Residential Properties Dataset
 
-## 📋 Executive Summary
+##  Executive Summary
 
 This document provides an extensive description of the residential properties dataset used in the house price prediction project. The dataset contains **24,634 residential property transactions** spanning **16+ years** (2002-2018) with **19 features** covering property characteristics, location, and sale information.
 
 ---
 
-## 🏠 Dataset Overview
+##  Dataset Overview
 
 ### Basic Information
 - **Total Records**: 24,634 properties
@@ -23,7 +23,7 @@ Dataset Shape: (24,634, 19)
 
 ---
 
-## 📊 Feature Descriptions
+##  Feature Descriptions
 
 ### 1. **Property Identification**
 | Feature | Type | Description | Range/Values |
@@ -66,7 +66,7 @@ Dataset Shape: (24,634, 19)
 
 ---
 
-## 📈 Statistical Analysis
+##  Statistical Analysis
 
 ### Sale Price Distribution
 ```
@@ -99,7 +99,7 @@ Average Half Bathrooms:    0.4
 
 ---
 
-## 🕒 Temporal Analysis
+##  Temporal Analysis
 
 ### Time Period Coverage
 - **Start Date**: February 1, 2002
@@ -130,7 +130,7 @@ Average Half Bathrooms:    0.4
 
 ---
 
-## 🏘️ Geographic Distribution
+##  Geographic Distribution
 
 ### District Coverage
 - **Total Districts**: 15 (numbered 1-15)
@@ -144,7 +144,7 @@ Average Half Bathrooms:    0.4
 
 ---
 
-## 🏗️ Property Characteristics Analysis
+##  Property Characteristics Analysis
 
 ### Architectural Styles
 **Most Common Styles**:
@@ -186,7 +186,7 @@ Age Range:         129 years
 
 ---
 
-## 🛠️ Data Quality Assessment
+##  Data Quality Assessment
 
 ### Missing Values Analysis
 | Feature | Missing Count | Missing Percentage | Notes |
@@ -196,10 +196,10 @@ Age Range:         129 years
 | All Other Features | 0 | 0% | Complete data |
 
 ### Data Quality Indicators
-- ✅ **Completeness**: 99.96% complete (excluding expected nulls)
-- ✅ **Consistency**: Consistent data types and formats
-- ✅ **Accuracy**: Realistic value ranges
-- ✅ **Timeliness**: Recent data (up to 2018)
+- **Completeness**: 99.96% complete (excluding expected nulls)
+- **Consistency**: Consistent data types and formats
+- **Accuracy**: Realistic value ranges
+- **Timeliness**: Recent data (up to 2018)
 
 ### Potential Data Issues
 1. **Zero Sale Prices**: Some properties show $0 sale price (may indicate data entry errors or special transactions)
@@ -208,7 +208,7 @@ Age Range:         129 years
 
 ---
 
-## 📊 Feature Engineering Opportunities
+##  Feature Engineering Opportunities
 
 ### Derived Features Created
 1. **Property_Age**: 2024 - Year_Built
@@ -226,7 +226,7 @@ Age Range:         129 years
 
 ---
 
-## 🎯 Machine Learning Implications
+##  Machine Learning Implications
 
 ### Target Variable
 - **Sale_price**: Continuous variable with wide range ($0-$1.8M)
@@ -258,7 +258,7 @@ Age Range:         129 years
 
 ---
 
-## 📈 Business Insights
+##  Business Insights
 
 ### Market Characteristics
 1. **Affordable Market**: 80% of properties under $200K
@@ -283,7 +283,7 @@ Age Range:         129 years
 
 ---
 
-## 🔍 Data Limitations
+##  Data Limitations
 
 ### Current Limitations
 1. **Limited Early Data**: Sparse data from 2002-2008
@@ -301,7 +301,7 @@ Age Range:         129 years
 
 ---
 
-## 📋 Conclusion
+##  Conclusion
 
 This residential properties dataset provides a comprehensive foundation for house price prediction with:
 
@@ -319,4 +319,4 @@ The dataset is well-suited for machine learning applications and provides excell
 **Last Updated**: 2018  
 **Total Records**: 24,634  
 **Features**: 19  
-**Quality Score**: 9.5/10 
+**Quality Score**: 9.5/10
